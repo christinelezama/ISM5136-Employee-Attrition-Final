@@ -1,0 +1,8 @@
+check,rows_train,rows_test,note
+years_at_company > total_working_years,2065,878,tenure cannot exceed career length
+years_since_promotion > years_at_company,876,366,promotion gap longer than tenure
+total_working_years > age - 14,17,3,worked since before age 14
+monthly_income <= 0,0,0,
+commute_minutes == 0,18070,7596,may be remote workers
+work_mode == Remote and commute_minutes > 0,125003,53780,inconsistent if commute counts
+uses_ai_tools_at_work False and perceived_ai_job_risk > 0,274390,117950,informational

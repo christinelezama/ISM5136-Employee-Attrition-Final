@@ -1,0 +1,7 @@
+configuration,fold,roc_auc
+equal_weight_three_model_ensemble,1,0.8334877318529881
+equal_weight_three_model_ensemble,2,0.8341571450277647
+equal_weight_three_model_ensemble,3,0.8328023607528732
+equal_weight_three_model_ensemble,4,0.834081198019491
+equal_weight_three_model_ensemble,5,0.8333961858182555
+equal_weight_three_model_ensemble,overall_oof,0.833581315855535

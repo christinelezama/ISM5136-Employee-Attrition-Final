@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataModelVersion": 1,
+  "id": "sess_b1b638e3-3e7d-4736-8361-d3e1a0947cc2",
+  "title": "Validate Feature Engineering Checkpoint 1",
+  "agentMode": "validator",
+  "workspacePaths": [
+    "/Users/christinelezama/Desktop/ISM5136-Employee-Attrition"
+  ],
+  "rootPaths": [
+    "/Users/christinelezama/Desktop/ISM5136-Employee-Attrition"
+  ],
+  "createdAt": "2026-12-06T06:45:46.864Z",
+  "lastModifiedAt": "2026-12-06T07:11:52.873Z",
+  "modelId": "claude-sonnet-5.5",
+  "modelNamedBy": {
+    "modelId": "claude-sonnet-5.5",
+    "by": "client"
+  },
+  "autopilot": true,
+  "approveForMe": true,
+  "workflowLaunch": "when-asked",
+  "effortLevel": "high",
+  "contextSnapshotModelDisplay": {
+    "modelId": "claude-sonnet-5.5",
+    "display": "Claude Sonnet 5.5"
+  },
+  "semanticReviewEnabled": true,
+  "disableAutoCompaction": false,
+  "ftaEnabled": false,
+  "workflowsEnabled": false,
+  "codeReviewEnabled": false,
+  "specPlanEnabled": false,
+  "specWorkflow": "quick",
+  "specSkipClarificationEnabled": true,
+  "memoryConfig": {
+    "mode": "disabled",
+    "reflection": false
+  },
+  "memoryConfigSource": "legacy",
+  "memoryToolProfile": "legacy",
+  "status": "idle",
+  "_meta": {
+    "kiro": {
+      "policyPreset": [
+        "edit-workspace"
+      ],
+      "shellType": "zsh",
+      "settings": {
+        "workflows": {
+          "enabled": false
+        },
+        "goal": {
+          "enabled": false
+        },
+        "codeReview": {
+          "enabled": false
+        }
+      }
+    }
+  }
+}

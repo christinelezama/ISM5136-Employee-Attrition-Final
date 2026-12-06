@@ -1,0 +1,8 @@
+variable,rate_spread_max_minus_min
+work_mode,0.1253
+job_role,0.0342
+gender,0.0305
+department,0.0125
+marital_status,0.0091
+education_level,0.0064
+uses_ai_tools_at_work,0.0016

@@ -1,0 +1,6 @@
+fold,train_rows,validation_rows,output_columns,same_columns_as_fold_1,missing_values,id_or_target_in_output,overtime_mean_learned_in_fold,overtime_mean_all_train_rows,scaled_overtime_mean_train_part,scaled_overtime_mean_validation_part
+1,559751,139938,80,True,0,False,6.0977,6.09552,0.0,-0.00306
+2,559751,139938,80,True,0,False,6.0954,6.09552,-0.0,0.00018
+3,559751,139938,80,True,0,False,6.09412,6.09552,0.0,0.00198
+4,559751,139938,80,True,0,False,6.09538,6.09552,0.0,0.00021
+5,559752,139937,80,True,0,False,6.09503,6.09552,-0.0,0.0007

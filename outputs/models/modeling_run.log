@@ -1,0 +1,49 @@
+dummy_prior: fold 1/5 ROC AUC = 0.500000
+dummy_prior: fold 2/5 ROC AUC = 0.500000
+dummy_prior: fold 3/5 ROC AUC = 0.500000
+dummy_prior: fold 4/5 ROC AUC = 0.500000
+dummy_prior: fold 5/5 ROC AUC = 0.500000
+logistic_c_0_3: fold 1/5 ROC AUC = 0.831346
+logistic_c_0_3: fold 2/5 ROC AUC = 0.831498
+logistic_c_0_3: fold 3/5 ROC AUC = 0.830549
+logistic_c_0_3: fold 4/5 ROC AUC = 0.831618
+logistic_c_0_3: fold 5/5 ROC AUC = 0.831017
+logistic_c_1_0: fold 1/5 ROC AUC = 0.831345
+logistic_c_1_0: fold 2/5 ROC AUC = 0.831501
+logistic_c_1_0: fold 3/5 ROC AUC = 0.830543
+logistic_c_1_0: fold 4/5 ROC AUC = 0.831618
+logistic_c_1_0: fold 5/5 ROC AUC = 0.831011
+extra_trees_leaf_5: fold 1/5 ROC AUC = 0.828672
+extra_trees_leaf_5: fold 2/5 ROC AUC = 0.829337
+extra_trees_leaf_5: fold 3/5 ROC AUC = 0.827842
+extra_trees_leaf_5: fold 4/5 ROC AUC = 0.829452
+extra_trees_leaf_5: fold 5/5 ROC AUC = 0.828123
+extra_trees_leaf_15: fold 1/5 ROC AUC = 0.830032
+extra_trees_leaf_15: fold 2/5 ROC AUC = 0.830904
+extra_trees_leaf_15: fold 3/5 ROC AUC = 0.828858
+extra_trees_leaf_15: fold 4/5 ROC AUC = 0.830522
+extra_trees_leaf_15: fold 5/5 ROC AUC = 0.829639
+hist_gradient_boosting_fast: fold 1/5 ROC AUC = 0.834132
+hist_gradient_boosting_fast: fold 2/5 ROC AUC = 0.835204
+hist_gradient_boosting_fast: fold 3/5 ROC AUC = 0.834114
+hist_gradient_boosting_fast: fold 4/5 ROC AUC = 0.835204
+hist_gradient_boosting_fast: fold 5/5 ROC AUC = 0.834388
+hist_gradient_boosting_regularized: fold 1/5 ROC AUC = 0.834317
+hist_gradient_boosting_regularized: fold 2/5 ROC AUC = 0.835317
+hist_gradient_boosting_regularized: fold 3/5 ROC AUC = 0.834158
+hist_gradient_boosting_regularized: fold 4/5 ROC AUC = 0.835307
+hist_gradient_boosting_regularized: fold 5/5 ROC AUC = 0.834667
+
+Modeling completed.
+                  algorithm                      configuration  mean_roc_auc  std_roc_auc  minimum_fold_roc_auc  maximum_fold_roc_auc                                                                          hyperparameters
+Histogram Gradient Boosting hist_gradient_boosting_regularized      0.834753     0.000542              0.834158              0.835317 {"l2_regularization": 2.0, "learning_rate": 0.05, "max_iter": 300, "max_leaf_nodes": 31}
+Histogram Gradient Boosting        hist_gradient_boosting_fast      0.834608     0.000554              0.834114              0.835204 {"l2_regularization": 1.0, "learning_rate": 0.08, "max_iter": 200, "max_leaf_nodes": 31}
+        Logistic regression                     logistic_c_0_3      0.831206     0.000431              0.830549              0.831618                                           {"C": 0.3, "max_iter": 400, "solver": "lbfgs"}
+        Logistic regression                     logistic_c_1_0      0.831204     0.000434              0.830543              0.831618                                           {"C": 1.0, "max_iter": 400, "solver": "lbfgs"}
+                Extra Trees                extra_trees_leaf_15      0.829991     0.000795              0.828858              0.830904          {"max_features": 0.7, "min_samples_leaf": 15, "n_estimators": 150, "n_jobs": 2}
+                Extra Trees                 extra_trees_leaf_5      0.828685     0.000714              0.827842              0.829452           {"max_features": 0.7, "min_samples_leaf": 5, "n_estimators": 150, "n_jobs": 2}
+           Dummy classifier                        dummy_prior      0.500000     0.000000              0.500000              0.500000                                                                    {"strategy": "prior"}
+
+Submission model: hist_gradient_boosting_regularized
+  rows  columns_match_sample  id_order_matches_sample  missing_probability_count  minimum_probability  maximum_probability  probabilities_in_zero_one
+299867                  True                     True                          0             0.001634             0.941341                       True

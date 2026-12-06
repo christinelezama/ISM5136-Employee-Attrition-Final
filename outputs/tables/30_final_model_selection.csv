@@ -1,0 +1,2 @@
+selected_submission_model,algorithm,selection_mean_roc_auc,selection_std_roc_auc,ensemble_mean_roc_auc_exploratory,ensemble_selected_for_submission,reason
+hist_gradient_boosting_regularized,Histogram Gradient Boosting,0.8347531201924572,0.0005422795118656081,0.8335849242942744,False,Best individual mean ROC AUC; ensemble retained as exploratory because selection and evaluation share OOF predictions.

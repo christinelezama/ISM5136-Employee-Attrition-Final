@@ -1,0 +1,50 @@
+variable,level,attrition_rate,count
+gender,Female,0.1767529493428861,322699
+gender,Male,0.17915247058950476,370701
+gender,Non-binary,0.17978227060653187,3215
+gender,Prefer not to say,0.14931685100845804,3074
+marital_status,Divorced,0.1852083986211219,35101
+marital_status,Married,0.17611054087765662,371193
+marital_status,Single,0.1793316177848975,293395
+education_level,Bachelors,0.1789660227098694,411363
+education_level,High School,0.18093350153180754,38843
+education_level,Masters,0.17586338785519834,222235
+education_level,PhD,0.17454492072812683,27248
+department,Customer Support,0.17740693928364393,105227
+department,Engineering,0.17297616217120615,227118
+department,Finance,0.18224834172374305,46283
+department,Human Resources,0.1778438795745448,22188
+department,Marketing,0.17705342566007995,53289
+department,Operations,0.1803837605743609,85939
+department,Research & Development,0.17623451807089974,43357
+department,Sales,0.18552215189873417,116288
+job_role,Account Executive,0.19209920546521125,40401
+job_role,Accountant,0.18985473012873508,16934
+job_role,Content Strategist,0.18496876888978442,14889
+job_role,Customer Success Manager,0.17655191483478502,28932
+job_role,Data Engineer,0.17566731141199227,51700
+job_role,Engineering Manager,0.1579426331355769,57141
+job_role,Finance Manager,0.17101490825688073,13952
+job_role,Financial Analyst,0.1840379245405546,15399
+job_role,Growth Manager,0.16783216783216784,23309
+job_role,HR Business Partner,0.18941882859408632,8827
+job_role,HR Manager,0.16320272572402045,8805
+job_role,Marketing Specialist,0.1834205818037241,15091
+job_role,Operations Analyst,0.18702182806108109,32023
+job_role,Operations Manager,0.17661530050910582,29267
+job_role,Product Researcher,0.18569795503619968,15746
+job_role,Program Manager,0.17627022424070393,24661
+job_role,QA Engineer,0.17791379310344826,58000
+job_role,R&D Manager,0.16025059764240376,12131
+job_role,Recruiter,0.1836734693877551,4557
+job_role,Research Scientist,0.17924711047975722,15487
+job_role,Sales Development Rep,0.19057108863771566,33620
+job_role,Sales Manager,0.17522772980007098,42265
+job_role,Software Engineer,0.18014205582661225,60258
+job_role,Support Specialist,0.1851444807805715,37306
+job_role,Support Team Lead,0.17064224889709653,38988
+work_mode,Hybrid,0.17110006387646848,360070
+work_mode,Onsite,0.23794842051172468,196551
+work_mode,Remote,0.1126037967959292,143068
+uses_ai_tools_at_work,False,0.17892051459601296,274390
+uses_ai_tools_at_work,True,0.1772705790514438,425299

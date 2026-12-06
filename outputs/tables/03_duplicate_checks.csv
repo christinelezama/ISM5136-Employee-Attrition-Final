@@ -1,0 +1,7 @@
+check,result
+duplicate rows excluding id (train),0
+duplicate rows excluding id (test),0
+duplicate ids (train),0
+duplicate ids (test),0
+ids shared between train and test,0
+test ids match sample_submission ids,True

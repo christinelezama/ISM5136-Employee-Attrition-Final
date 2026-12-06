@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataModelVersion": 1,
+  "id": "sess_70d33380-1f8a-4c3b-9944-0005a7b2b819",
+  "title": "Build Employee Attrition Classifier With Baseline",
+  "agentMode": "modeler",
+  "workspacePaths": [
+    "/Users/christinelezama/Desktop/ISM5136-Employee-Attrition"
+  ],
+  "rootPaths": [
+    "/Users/christinelezama/Desktop/ISM5136-Employee-Attrition"
+  ],
+  "createdAt": "2026-12-06T07:07:17.129Z",
+  "lastModifiedAt": "2026-12-06T08:10:33.687Z",
+  "modelId": "gpt-5.6-terra",
+  "modelNamedBy": {
+    "modelId": "gpt-5.6-terra",
+    "by": "client"
+  },
+  "autopilot": true,
+  "approveForMe": true,
+  "workflowLaunch": "when-asked",
+  "effortLevel": "high",
+  "contextSnapshotModelDisplay": {
+    "modelId": "gpt-5.6-terra",
+    "display": "GPT 5.6 Terra"
+  },
+  "semanticReviewEnabled": true,
+  "disableAutoCompaction": false,
+  "ftaEnabled": false,
+  "workflowsEnabled": false,
+  "codeReviewEnabled": false,
+  "specPlanEnabled": false,
+  "specWorkflow": "quick",
+  "specSkipClarificationEnabled": true,
+  "memoryConfig": {
+    "mode": "disabled",
+    "reflection": false
+  },
+  "memoryConfigSource": "legacy",
+  "memoryToolProfile": "legacy",
+  "status": "idle",
+  "_meta": {
+    "kiro": {
+      "policyPreset": [
+        "edit-workspace"
+      ],
+      "shellType": "zsh",
+      "settings": {
+        "workflows": {
+          "enabled": false
+        },
+        "goal": {
+          "enabled": false
+        },
+        "codeReview": {
+          "enabled": false
+        }
+      }
+    }
+  }
+}

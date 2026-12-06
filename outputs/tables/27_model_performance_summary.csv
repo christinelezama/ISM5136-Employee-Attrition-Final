@@ -1,0 +1,8 @@
+algorithm,configuration,mean_roc_auc,std_roc_auc,minimum_fold_roc_auc,maximum_fold_roc_auc,hyperparameters
+Histogram Gradient Boosting,hist_gradient_boosting_regularized,0.8347531201924572,0.0005422795118656081,0.8341580952092604,0.8353170556822288,"{""l2_regularization"": 2.0, ""learning_rate"": 0.05, ""max_iter"": 300, ""max_leaf_nodes"": 31}"
+Histogram Gradient Boosting,hist_gradient_boosting_fast,0.8346083443175143,0.0005544144682099656,0.8341141764518848,0.8352042581996019,"{""l2_regularization"": 1.0, ""learning_rate"": 0.08, ""max_iter"": 200, ""max_leaf_nodes"": 31}"
+Logistic regression,logistic_c_0_3,0.8312056872793431,0.00043073484636094276,0.8305492138104271,0.8316183631441594,"{""C"": 0.3, ""max_iter"": 400, ""solver"": ""lbfgs""}"
+Logistic regression,logistic_c_1_0,0.8312037322618651,0.00043424244976028554,0.8305429231933883,0.8316182664352617,"{""C"": 1.0, ""max_iter"": 400, ""solver"": ""lbfgs""}"
+Extra Trees,extra_trees_leaf_15,0.8299910909105715,0.0007945569272444772,0.8288579659880182,0.8309043731222087,"{""max_features"": 0.7, ""min_samples_leaf"": 15, ""n_estimators"": 150, ""n_jobs"": 2}"
+Extra Trees,extra_trees_leaf_5,0.8286854337368936,0.0007142735665443487,0.8278419656998888,0.8294522706187839,"{""max_features"": 0.7, ""min_samples_leaf"": 5, ""n_estimators"": 150, ""n_jobs"": 2}"
+Dummy classifier,dummy_prior,0.5,0.0,0.5,0.5,"{""strategy"": ""prior""}"

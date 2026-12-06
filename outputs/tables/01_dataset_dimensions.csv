@@ -1,0 +1,4 @@
+dataset,rows,columns
+train,699689,29
+test,299867,28
+sample_submission,299867,2

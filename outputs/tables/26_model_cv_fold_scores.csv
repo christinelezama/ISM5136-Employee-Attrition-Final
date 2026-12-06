@@ -1,0 +1,36 @@
+algorithm,configuration,fold,roc_auc
+Dummy classifier,dummy_prior,1,0.5
+Dummy classifier,dummy_prior,2,0.5
+Dummy classifier,dummy_prior,3,0.5
+Dummy classifier,dummy_prior,4,0.5
+Dummy classifier,dummy_prior,5,0.5
+Logistic regression,logistic_c_0_3,1,0.8313462683124984
+Logistic regression,logistic_c_0_3,2,0.8314979004167451
+Logistic regression,logistic_c_0_3,3,0.8305492138104271
+Logistic regression,logistic_c_0_3,4,0.8316183631441594
+Logistic regression,logistic_c_0_3,5,0.831016690712886
+Logistic regression,logistic_c_1_0,1,0.8313453050336304
+Logistic regression,logistic_c_1_0,2,0.8315012717182128
+Logistic regression,logistic_c_1_0,3,0.8305429231933883
+Logistic regression,logistic_c_1_0,4,0.8316182664352617
+Logistic regression,logistic_c_1_0,5,0.8310108949288315
+Extra Trees,extra_trees_leaf_5,1,0.828672326628646
+Extra Trees,extra_trees_leaf_5,2,0.8293373743241458
+Extra Trees,extra_trees_leaf_5,3,0.8278419656998888
+Extra Trees,extra_trees_leaf_5,4,0.8294522706187839
+Extra Trees,extra_trees_leaf_5,5,0.8281232314130043
+Extra Trees,extra_trees_leaf_15,1,0.8300323650143069
+Extra Trees,extra_trees_leaf_15,2,0.8309043731222087
+Extra Trees,extra_trees_leaf_15,3,0.8288579659880182
+Extra Trees,extra_trees_leaf_15,4,0.8305217250917818
+Extra Trees,extra_trees_leaf_15,5,0.8296390253365422
+Histogram Gradient Boosting,hist_gradient_boosting_fast,1,0.8341317879946584
+Histogram Gradient Boosting,hist_gradient_boosting_fast,2,0.8352036949721051
+Histogram Gradient Boosting,hist_gradient_boosting_fast,3,0.8341141764518848
+Histogram Gradient Boosting,hist_gradient_boosting_fast,4,0.8352042581996019
+Histogram Gradient Boosting,hist_gradient_boosting_fast,5,0.8343878039693216
+Histogram Gradient Boosting,hist_gradient_boosting_regularized,1,0.8343167029723817
+Histogram Gradient Boosting,hist_gradient_boosting_regularized,2,0.8353170556822288
+Histogram Gradient Boosting,hist_gradient_boosting_regularized,3,0.8341580952092604
+Histogram Gradient Boosting,hist_gradient_boosting_regularized,4,0.8353065992559797
+Histogram Gradient Boosting,hist_gradient_boosting_regularized,5,0.8346671478424349

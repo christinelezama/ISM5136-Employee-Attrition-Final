@@ -1,0 +1,43 @@
+feature,type,status
+age,numeric,retained (original)
+job_level,numeric,retained (original)
+monthly_income,numeric,retained (original)
+stock_option_level,numeric,retained (original)
+salary_hike_pct,numeric,retained (original)
+years_at_company,numeric,retained (original)
+total_working_years,numeric,retained (original)
+years_since_promotion,numeric,retained (original)
+num_prior_companies,numeric,retained (original)
+commute_minutes,numeric,retained (original)
+overtime_hours_per_week,numeric,retained (original)
+business_travel_days_per_year,numeric,retained (original)
+training_hours,numeric,retained (original)
+manager_support_score,numeric,retained (original)
+burnout_score,numeric,retained (original)
+engagement_score,numeric,retained (original)
+work_life_balance_score,numeric,retained (original)
+performance_rating,numeric,retained (original)
+last_review_score,numeric,retained (original)
+perceived_ai_job_risk,numeric,retained (original)
+gender,nominal (one-hot),retained (original)
+marital_status,nominal (one-hot),retained (original)
+department,nominal (one-hot),retained (original)
+job_role,nominal (one-hot),retained (original)
+work_mode,nominal (one-hot),retained (original)
+uses_ai_tools_at_work,binary,retained (original)
+education_rank,numeric,transformed (from education_level)
+tenure_exceeds_career,binary,created
+promotion_gap_exceeds_tenure,binary,created
+started_working_too_early,binary,created
+zero_commute,binary,created
+burnout_minus_engagement,numeric,created
+engagement_x_manager_support,numeric,created
+overtime_per_wlb,numeric,created
+promo_gap_to_tenure,numeric,created
+tenure_to_career,numeric,created
+income_per_job_level,numeric,created
+income_per_career_year,numeric,created
+onsite_x_burnout,numeric,created
+onsite_x_overtime,numeric,created
+remote_x_burnout,numeric,created
+remote_x_overtime,numeric,created

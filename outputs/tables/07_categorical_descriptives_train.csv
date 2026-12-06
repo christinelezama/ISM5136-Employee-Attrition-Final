@@ -1,0 +1,50 @@
+variable,level,count,percent
+gender,Male,370701,52.98
+gender,Female,322699,46.12
+gender,Non-binary,3215,0.46
+gender,Prefer not to say,3074,0.44
+marital_status,Married,371193,53.05
+marital_status,Single,293395,41.93
+marital_status,Divorced,35101,5.02
+education_level,Bachelors,411363,58.79
+education_level,Masters,222235,31.76
+education_level,High School,38843,5.55
+education_level,PhD,27248,3.89
+department,Engineering,227118,32.46
+department,Sales,116288,16.62
+department,Customer Support,105227,15.04
+department,Operations,85939,12.28
+department,Marketing,53289,7.62
+department,Finance,46283,6.61
+department,Research & Development,43357,6.2
+department,Human Resources,22188,3.17
+job_role,Software Engineer,60258,8.61
+job_role,QA Engineer,58000,8.29
+job_role,Engineering Manager,57141,8.17
+job_role,Data Engineer,51700,7.39
+job_role,Sales Manager,42265,6.04
+job_role,Account Executive,40401,5.77
+job_role,Support Team Lead,38988,5.57
+job_role,Support Specialist,37306,5.33
+job_role,Sales Development Rep,33620,4.8
+job_role,Operations Analyst,32023,4.58
+job_role,Operations Manager,29267,4.18
+job_role,Customer Success Manager,28932,4.13
+job_role,Program Manager,24661,3.52
+job_role,Growth Manager,23309,3.33
+job_role,Accountant,16934,2.42
+job_role,Product Researcher,15746,2.25
+job_role,Research Scientist,15487,2.21
+job_role,Financial Analyst,15399,2.2
+job_role,Marketing Specialist,15091,2.16
+job_role,Content Strategist,14889,2.13
+job_role,Finance Manager,13952,1.99
+job_role,R&D Manager,12131,1.73
+job_role,HR Business Partner,8827,1.26
+job_role,HR Manager,8805,1.26
+job_role,Recruiter,4557,0.65
+work_mode,Hybrid,360070,51.46
+work_mode,Onsite,196551,28.09
+work_mode,Remote,143068,20.45
+uses_ai_tools_at_work,True,425299,60.78
+uses_ai_tools_at_work,False,274390,39.22

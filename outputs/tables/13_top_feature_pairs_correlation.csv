@@ -1,0 +1,11 @@
+feature_a,feature_b,corr
+years_at_company,total_working_years,0.817
+age,total_working_years,0.767
+job_level,monthly_income,0.761
+job_level,years_at_company,0.718
+age,job_level,0.662
+manager_support_score,engagement_score,0.659
+job_level,total_working_years,0.655
+age,years_at_company,0.642
+overtime_hours_per_week,work_life_balance_score,-0.624
+monthly_income,years_at_company,0.614

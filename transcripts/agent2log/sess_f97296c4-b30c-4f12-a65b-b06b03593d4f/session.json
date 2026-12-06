@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "dataModelVersion": 1,
+  "id": "sess_f97296c4-b30c-4f12-a65b-b06b03593d4f",
+  "title": "Prepare Features For Binary Classification Model",
+  "agentMode": "feature-engineer",
+  "workspacePaths": [
+    "/Users/christinelezama/Desktop/ISM5136-Employee-Attrition"
+  ],
+  "rootPaths": [
+    "/Users/christinelezama/Desktop/ISM5136-Employee-Attrition"
+  ],
+  "createdAt": "2026-12-06T06:34:18.135Z",
+  "lastModifiedAt": "2026-12-06T07:15:57.858Z",
+  "modelId": "claude-sonnet-5.5",
+  "modelNamedBy": {
+    "modelId": "claude-sonnet-5.5",
+    "by": "client"
+  },
+  "autopilot": true,
+  "approveForMe": true,
+  "workflowLaunch": "when-asked",
+  "effortLevel": "high",
+  "contextSnapshotModelDisplay": {
+    "modelId": "claude-sonnet-5.5",
+    "display": "Claude Sonnet 5.5"
+  },
+  "semanticReviewEnabled": true,
+  "disableAutoCompaction": false,
+  "ftaEnabled": false,
+  "workflowsEnabled": false,
+  "codeReviewEnabled": false,
+  "specPlanEnabled": false,
+  "specWorkflow": "quick",
+  "specSkipClarificationEnabled": true,
+  "memoryConfig": {
+    "mode": "disabled",
+    "reflection": false
+  },
+  "memoryConfigSource": "legacy",
+  "memoryToolProfile": "legacy",
+  "status": "idle",
+  "_meta": {
+    "kiro": {
+      "policyPreset": [
+        "edit-workspace"
+      ],
+      "shellType": "zsh",
+      "settings": {
+        "workflows": {
+          "enabled": false
+        },
+        "goal": {
+          "enabled": false
+        },
+        "codeReview": {
+          "enabled": false
+        }
+      }
+    }
+  }
+}

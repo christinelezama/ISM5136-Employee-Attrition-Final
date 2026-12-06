@@ -1,0 +1,7 @@
+test,passed,detail
+frame containing id and attrition: neither appears in encoded columns,True,80 encoded columns
+frame containing id and attrition: output identical to inputs-only frame,True,"same values, same column order"
+"fitted with attrition in X, then applied to test (no attrition column)",True,80 encoded columns
+extra column 'leak_col': raises an error,True,Unexpected columns ['leak_col']; missing columns []. Pass the output o
+missing input column: raises an error,True,Unexpected columns []; missing columns ['burnout_score']. Pass the out
+load_prepared(): no id or attrition in X_train / X_test,True,"X_train (699689, 42), X_test (299867, 42)"
